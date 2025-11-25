@@ -1,6 +1,10 @@
 # My Portfolio
 
-A modern, interactive 3D portfolio website built with React, Three.js, and Vite. This portfolio showcases my work, experience, and skills as an AI-driven full stack developer.
+A cutting-edge, interactive 3D portfolio website that showcases my expertise as an AI-driven full-stack developer. This portfolio combines stunning visual design with modern web technologies to create an immersive experience that highlights my work, professional experience, and technical skills.
+
+## 🌟 Overview
+
+This portfolio is more than just a website—it's a demonstration of technical excellence and creative innovation. Built with React 19 and Three.js, it features immersive 3D experiences, smooth GSAP animations, responsive design, and performance optimization.
 
 ## 🚀 Features
 

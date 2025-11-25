@@ -41,7 +41,7 @@ const Contact = () => {
 
   return (
     <section id="contact" className="flex-center section-padding">
-      <div className="w-full h-full md:px-10 px-5">
+      <div className="w-full h-full px-4 sm:px-5 md:px-10">
         <TitleHeader
           title="Get in Touch – Let's Connect"
           subtitle="Contact Information"
@@ -83,9 +83,9 @@ const Contact = () => {
             </svg>
           }
         />
-        <div className="grid-12-cols mt-16">
-          <div className="xl:col-span-5">
-            <div className="flex-center card-border rounded-xl p-10">
+        <div className="grid-12-cols mt-8 md:mt-12 lg:mt-16">
+          <div className="lg:col-span-5">
+            <div className="flex-center card-border rounded-xl p-6 sm:p-8 md:p-10">
               <form
                 ref={formRef}
                 onSubmit={handleSubmit}
@@ -144,8 +144,8 @@ const Contact = () => {
               </form>
             </div>
           </div>
-          <div className="xl:col-span-7 min-h-96">
-            <div className="bg-[#cd7c2e] w-full h-full hover:cursor-grab rounded-3xl overflow-hidden">
+          <div className="lg:col-span-7 min-h-[300px] sm:min-h-96 mt-6 lg:mt-0">
+            <div className="bg-[#cd7c2e] w-full h-full min-h-[300px] sm:min-h-96 hover:cursor-grab rounded-2xl md:rounded-3xl overflow-hidden">
               <ContactExperience />
             </div>
           </div>

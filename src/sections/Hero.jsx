@@ -28,8 +28,8 @@ const Hero = () => {
       </div>
       <div className="hero-layout">
         {/* {left : hero-content} */}
-        <header className="flex flex-col justify-center xl:w-1/2 w-full xl:pl-20 md:px-20 px-5 mt-responsive relative z-20">
-          <div className="flex flex-col gap-7 xl:max-w-[90%]">
+        <header className="flex flex-col justify-center xl:w-1/2 w-full xl:pl-20 md:px-10 lg:px-20 px-4 sm:px-5 mt-responsive relative z-20">
+          <div className="flex flex-col gap-5 sm:gap-6 md:gap-7 xl:max-w-[90%]">
             <div className="hero-text">
               <h1>Shaping 
                 {words.map((word, index) => (
@@ -50,12 +50,12 @@ const Hero = () => {
               <h1>into my Projects </h1>
               <h1> that deliver Results and make difference</h1>
             </div>
-            <p className="text-white-50 md:text-xl text-lg relative z-10 pointer-events-none leading-relaxed">
+            <p className="text-white-50 md:text-xl text-sm sm:text-base md:text-lg relative z-10 pointer-events-none leading-relaxed">
               Hi, I'm Mirna, AI-driven full stack developer, specializing in building smart web applications and scalable solutions.
             </p>
-            <div className="mt-2">
+            <div className="mt-2 sm:mt-4">
               <Button
-                className="md:w-80 md:h-16 w-60 h-12"
+                className="md:w-80 md:h-16 w-full sm:w-60 h-12 text-sm sm:text-base"
                 id="button"
                 text="Discover My Work" />
             </div>
